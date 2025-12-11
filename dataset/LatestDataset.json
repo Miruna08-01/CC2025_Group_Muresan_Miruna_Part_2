@@ -1,0 +1,19 @@
+{
+    "name": "LatestDataset",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "LinkServiceMiruna",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "Json",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobStorageLocation",
+                "folderPath": "latest",
+                "container": "processeddata"
+            }
+        },
+        "schema": {}
+    }
+}

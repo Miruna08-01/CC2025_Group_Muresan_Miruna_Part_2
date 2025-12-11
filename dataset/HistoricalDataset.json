@@ -1,0 +1,19 @@
+{
+    "name": "HistoricalDataset",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "LinkServiceMiruna",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "Json",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobStorageLocation",
+                "folderPath": "historical",
+                "container": "processeddata"
+            }
+        },
+        "schema": {}
+    }
+}

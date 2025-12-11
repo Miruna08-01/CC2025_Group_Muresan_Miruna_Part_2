@@ -1,0 +1,23 @@
+{
+    "name": "RawDataset",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "LinkServiceMiruna",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "DelimitedText",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobStorageLocation",
+                "fileName": "*.csv",
+                "container": "rawdata"
+            },
+            "columnDelimiter": ",",
+            "escapeChar": "\\",
+            "firstRowAsHeader": true,
+            "quoteChar": "\""
+        },
+        "schema": []
+    }
+}

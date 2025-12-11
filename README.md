@@ -1,4 +1,3 @@
-# CC2025_32811_Dragotoniu_Corina_Part_2
 # ETL Pipeline - Device Data Processing Solution
 
 ## Table of Contents
@@ -11,7 +10,7 @@
 ## 1. Conceptual Architecture
 
 ### Overview
-This ETL pipeline processes device data from raw CSV files, transforms the data per device, and outputs structured JSON files with both current state and historical tracking capabilities.
+This ETL   pipeline processes device data from raw CSV files, transforms the data per device, and outputs structured JSON files with both current state and historical tracking capabilities.
 
 ### Architecture Diagram
 
@@ -164,7 +163,7 @@ This ETL pipeline processes device data from raw CSV files, transforms the data 
    - **Aggregate**: `aggregate1` → Group by device_id
    - **Derived Column**: `derivedColumn1` → Calculate 4 new metrics
    - **Sinks**:
-     - `historical` → Write to `/by-timestamp/{timestamp}/device-{id}.json`
+     - `historical` → Write to `/historical/{timestamp}/device-{id}.json`
      - `latest` → Write to `/latest/device-{id}.json`
 
 #### Step 3: Configure Logic App
@@ -332,7 +331,7 @@ processed-data/
 ### Output Requirements
 - One JSON file per device per run
 - `/latest/` folder with current state (overwritten)
-- `/by-timestamp/` folder with historical records
+- `/historical/` folder with historical records
 - JSON includes: device_id, timestamp, time_window, records, summary
 
 ### Notification Requirements
